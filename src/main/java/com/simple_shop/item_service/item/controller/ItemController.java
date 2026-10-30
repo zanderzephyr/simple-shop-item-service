@@ -59,7 +59,7 @@ public final class ItemController {
 	@PutMapping("/modify-item/{itemId}")
 	public ResponseEntity<ItemDto> modifyItem(//
 			@RequestHeader(name = "X-User-Id") final long executingUserId, //
-			@PathVariable("itemId") final long itemId, //
+			@PathVariable(name = "itemId") final long itemId, //
 			@RequestBody final ItemDto itemDto) {
 
 		final Item itemToModify = DtoMapper.toDomain(itemDto);
@@ -75,7 +75,7 @@ public final class ItemController {
 	@DeleteMapping("/delete-item/{itemId}")
 	public ResponseEntity<Void> deleteItem(//
 			@RequestHeader(name = "X-User-Id") final long executingUserId, //
-			@PathVariable("itemId") final long itemId) {
+			@PathVariable(name = "itemId") final long itemId) {
 
 		this.itemService.deleteItem(itemId, executingUserId);
 
