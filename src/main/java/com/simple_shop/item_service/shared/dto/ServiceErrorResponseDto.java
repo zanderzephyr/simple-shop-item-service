@@ -2,7 +2,10 @@ package com.simple_shop.item_service.shared.dto;
 
 import java.time.Instant;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
+
 public final class ServiceErrorResponseDto {
+	@JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd HH:mm:ss.SSS", timezone = "UTC")
 	private Instant timestamp;
 
 	private String message;
