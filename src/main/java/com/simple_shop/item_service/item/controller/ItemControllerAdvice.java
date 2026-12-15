@@ -22,7 +22,7 @@ public final class ItemControllerAdvice {
 		final ServiceErrorResponseDto responseDto = new ServiceErrorResponseDto()//
 				.setDetail(exception.getMessage())//
 				.setHttpState(HttpStatus.NOT_FOUND.value())//
-				.setMessage("Item not found")//
+				.setMessage("Item not found!")//
 				.setTimestamp(Instant.now());
 		return ResponseEntity.status(HttpStatus.NOT_FOUND).body(responseDto);
 	}

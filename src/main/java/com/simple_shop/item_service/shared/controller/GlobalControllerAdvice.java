@@ -30,7 +30,7 @@ public final class GlobalControllerAdvice {
 		final ServiceErrorResponseDto responseDto = new ServiceErrorResponseDto()//
 				.setDetail(exception.getMessage())//
 				.setHttpState(HttpStatus.CONFLICT.value())//
-				.setMessage("Trying to work with a stale version")//
+				.setMessage("Trying to work with a stale version!")//
 				.setTimestamp(Instant.now());
 		return ResponseEntity.status(HttpStatus.CONFLICT).body(responseDto);
 	}
