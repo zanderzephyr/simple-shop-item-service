@@ -19,7 +19,6 @@ public final class ItemControllerAdvice {
 
 	@ExceptionHandler(ItemNotFoundException.class)
 	public ResponseEntity<ServiceErrorResponseDto> handleItemNotFoundException(final ItemNotFoundException exception) {
-
 		final ServiceErrorResponseDto responseDto = new ServiceErrorResponseDto()//
 				.setDetail(exception.getMessage())//
 				.setHttpState(HttpStatus.NOT_FOUND.value())//
