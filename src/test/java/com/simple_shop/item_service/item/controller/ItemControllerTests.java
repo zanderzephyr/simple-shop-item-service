@@ -74,7 +74,7 @@ public class ItemControllerTests {
 				.andExpect(MockMvcResultMatchers.status().isNotFound())//
 				.andExpect(MockMvcResultMatchers.jsonPath("$.detail").value(exception.getMessage()))//
 				.andExpect(MockMvcResultMatchers.jsonPath("$.httpState").value(HttpStatus.NOT_FOUND.value()))//
-				.andExpect(MockMvcResultMatchers.jsonPath("$.message").value("Item not found"))//
+				.andExpect(MockMvcResultMatchers.jsonPath("$.message").value("Item not found!"))//
 				.andReturn()//
 				.getResponse()//
 				.getContentAsString());
